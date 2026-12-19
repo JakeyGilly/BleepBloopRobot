@@ -1,3 +1,14 @@
 # Auto detect text files and perform LF normalization
 * text=auto
-Drivers/** linguist-vendored
+Drivers/** linguist-generated
+CMakeLists.txt linguist-generated
+cmake/gnu-tools-for-stm32.cmake linguist-generated
+cmake/vscode_generated.cmake linguist-generated
+include/stm32h5xx_hal_conf.h linguist-generated
+include/stm32h5xx_it.h linguist-generated
+include/stm32h5xx_nucleo_conf.h linguist-generated
+src/startup_stm32h563xx.S linguist-generated
+src/syscall.c linguist-generated
+src/sysmem.c linguist-generated
+src/system_stm32h5xx.c linguist-generated
+stm32h563xi_flash.ld linguist-generated
